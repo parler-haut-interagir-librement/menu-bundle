@@ -1,6 +1,6 @@
 {
     "name": "phil/menu-bundle",
-    "description": "Menus for Symfony: trees of items built in code, decorated by the application — counts, classes, badges —, their current item and ancestors marked from the request, a breadcrumb, and lists or cards in Twig",
+    "description": "Navigation menus and breadcrumbs for Symfony, built in code, decorated by the application, with the visitor's current page and its ancestors marked.",
     "license": "MIT",
     "type": "symfony-bundle",
     "keywords": [
@@ -27,6 +27,7 @@
         "symfony/http-foundation": "^8.2"
     },
     "require-dev": {
+        "ext-intl": "*",
         "phpunit/phpunit": "^13.4",
         "psr/log": "^3.0",
         "symfony/event-dispatcher": "^8.2",
@@ -34,12 +35,13 @@
         "symfony/http-kernel": "^8.2",
         "symfony/routing": "^8.2",
         "symfony/translation": "^8.2",
-        "symfony/translation-contracts": "^3.6",
+        "symfony/translation-contracts": "^3.8",
         "symfony/twig-bridge": "^8.2",
         "symfony/twig-bundle": "^8.2",
-        "twig/twig": "^3.21"
+        "twig/twig": "^3.31.1"
     },
     "suggest": {
+        "ext-intl": "For the labels that follow a count, ICU messages that the translator formats with it",
         "symfony/routing": "For the routes of items in the templates, and their absolute URLs in menu_breadcrumb_schema",
         "symfony/translation-contracts": "For the labels translated in menu_breadcrumb_schema, as the templates translate them",
         "twig/twig": "For menu, menu_breadcrumb, menu_breadcrumb_schema and the templates"
