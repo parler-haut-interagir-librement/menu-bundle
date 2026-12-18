@@ -21,7 +21,7 @@
     "require": {
         "php": ">=8.5",
         "ext-mbstring": "*",
-        "phil/url": "^0.2@dev",
+        "phil/url": "^0.2@dev || ^0.3@dev",
         "symfony/config": "^8.2",
         "symfony/dependency-injection": "^8.2",
         "symfony/http-foundation": "^8.2.2"
@@ -39,6 +39,9 @@
         "symfony/twig-bridge": "^8.2",
         "symfony/twig-bundle": "^8.2",
         "twig/twig": "^3.31.1"
+    },
+    "conflict": {
+        "symfony/routing": "<8.2.2"
     },
     "suggest": {
         "ext-intl": "For the labels that follow a count, ICU messages that the translator formats with it",
